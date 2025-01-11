@@ -23,3 +23,10 @@ https://aibolem.github.io/chart-nuclide/index-z1.html
 
 
 file:///E:/Users/XTreme.ws/Documents/Barionleg/Mendeleievf_%20TAB%C2%A3I%C2%A9$%C3%86/Periodensystem_Einfach.svg
+
+
+no 🔎 zoom
+
+https://aibolem.github.io/chart-nuclide/zindex.html
+
+![image](https://github.com/user-attachments/assets/e24b8e8c-74cf-494b-8a15-7d9feab3f284)
