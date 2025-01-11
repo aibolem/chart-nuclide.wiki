@@ -2,6 +2,11 @@
 
 https://people.physics.anu.edu.au/~ecs103/chart3d/
 
+Annotacion decey mode:
+
+![image](https://github.com/user-attachments/assets/7e81bfe6-1d9e-4f4c-a79f-a9a1f0ed2c94)
+
+
 https://aibolem.github.io/dbrein/FrontEnd/dbrhoinuclige.html
 
 ![image](https://github.com/user-attachments/assets/88e55379-b1a1-4dd2-91a3-4e25338efaf9)
