@@ -40,7 +40,17 @@ http://iklm.rf.gd blogo 🌀 T
 [![isocaunuc2](https://github.com/user-attachments/assets/88807c09-529b-4c74-8866-e9bbf3071ac2)
 ](https://aibolem.github.io/dbrein/FrontEnd/dbrhoinuclige.html)
 
+# Nuclides Table 
+
+click on image to view original interactive image with clickable nuclides with annotacion articles
+
+
+[![Nch_n](https://github.com/user-attachments/assets/697fefbb-0c10-449d-8e61-a9473303f37d)](https://aibolem.github.io/dbrein/FrontEnd/dbrhoinuclige.html)
+
+
 # PARIS Twindex HJÄRNVÄg DBRhÄIჼ
+
+click on image to view original image
 
 [![froide_pub](https://github.com/user-attachments/assets/5ca734f6-d792-4f88-bea7-fec9f2c78023)](https://barionleg.github.io/jszip/test/smile.gif)
 
