@@ -42,7 +42,5 @@ http://iklm.rf.gd blogo 🌀 T
 
 ![Twindex Hjärnväg DBRHÄIN](https://barionleg.github.io/jszip/test/smile.gif)](https://aibolem.github.io/dbrein/FrontEnd/dbrhoinuclige.html)
 
-
-
-
+![froide_pub](https://github.com/user-attachments/assets/5ca734f6-d792-4f88-bea7-fec9f2c78023)
 
