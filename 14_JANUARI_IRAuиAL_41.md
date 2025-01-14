@@ -40,7 +40,7 @@ http://iklm.rf.gd blogo 🌀 T
 [![isocaunuc2](https://github.com/user-attachments/assets/88807c09-529b-4c74-8866-e9bbf3071ac2)
 ](https://aibolem.github.io/dbrein/FrontEnd/dbrhoinuclige.html)
 
-![Twindex Hjärnväg DBRHÄIN](https://barionleg.github.io/jszip/test/smile.gif)](https://aibolem.github.io/dbrein/FrontEnd/dbrhoinuclige.html)
+# PARIS Twindex HJÄRNVÄg DBRhÄIჼ
 
-![froide_pub](https://github.com/user-attachments/assets/5ca734f6-d792-4f88-bea7-fec9f2c78023)
+[![froide_pub](https://github.com/user-attachments/assets/5ca734f6-d792-4f88-bea7-fec9f2c78023)](https://barionleg.github.io/jszip/test/smile.gif)
 
