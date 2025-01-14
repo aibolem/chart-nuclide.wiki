@@ -6,7 +6,8 @@ https://github.com/aibolem/chart-nuclide/wiki/14_JANUARI_IRAu%D0%B8AL_41/
 
 ISOCAUNUC = ISOTOPER_CAUCASUS_NUCLIDES
 
-![sshoot1](https://github.com/user-attachments/assets/69dab8f1-d849-4f58-aba6-d35e772c7bca)
+[![sshoot1](https://github.com/user-attachments/assets/69dab8f1-d849-4f58-aba6-d35e772c7bca)
+](https://aibolem.github.io/dbrein/FrontEnd/dbrhoinuclige.html)
 
 All begin near at ⛼ CRIMEE ...
 
@@ -38,7 +39,6 @@ http://iklm.rf.gd blogo 🌀 T
 ![isocaunuc2](https://github.com/user-attachments/assets/88807c09-529b-4c74-8866-e9bbf3071ac2)
 
 
-![Zch_nII](https://github.com/user-attachments/assets/8719c75f-714d-49d0-a5da-bb9e7c9a1c81)
 
 
 
