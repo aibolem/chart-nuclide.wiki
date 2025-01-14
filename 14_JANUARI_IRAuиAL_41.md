@@ -19,5 +19,27 @@ All begin near at ⛼ CRIMEE ...
 
 http://iklm.rf.gd blogo 🌀 T
 
-![isocaunuc8_nw2se](https://github.com/user-attachments/assets/a22e6c48-ae54-4504-9cdf-50636855fbb6)
+![isocaunuc7_w2n](https://github.com/user-attachments/assets/38b37b58-18bf-4dc9-8ed6-aabd6ff857bb)
+
+
+![isocaunuc6_w2e](https://github.com/user-attachments/assets/59525e6c-6c13-4cc9-8070-8192aee5c76e)
+
+
+![isocaunuc5_n2w](https://github.com/user-attachments/assets/84659be8-37a7-4d5e-86cf-d11dd67b9708)
+
+
+![isocaunuc4_e2w](https://github.com/user-attachments/assets/9c4e342e-12da-40a3-ab76-14c436e1b6c8)
+
+
+
+![isocaunuc3_e2w](https://github.com/user-attachments/assets/d6b90406-9f26-4804-b7d4-b1b44fc92941)
+
+
+![isocaunuc2](https://github.com/user-attachments/assets/88807c09-529b-4c74-8866-e9bbf3071ac2)
+
+
+![Zch_nII](https://github.com/user-attachments/assets/8719c75f-714d-49d0-a5da-bb9e7c9a1c81)
+
+
+
 
