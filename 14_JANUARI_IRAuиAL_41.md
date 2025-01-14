@@ -47,6 +47,10 @@ click on image to view original interactive image with clickable nuclides with a
 
 [![Nch_n](https://github.com/user-attachments/assets/697fefbb-0c10-449d-8e61-a9473303f37d)](https://aibolem.github.io/dbrein/FrontEnd/dbrhoinuclige.html)
 
+### Some symétrie like in my family 👪 sience a few hundred years  
+
+![image](https://github.com/user-attachments/assets/59a9bc0a-7c57-48d6-8245-eb72fe707f1a)
+
 
 # PARIS Twindex HJÄRNVÄg DBRhÄIჼ
 
