@@ -35,3 +35,5 @@ no 🔎 zoom
 https://aibolem.github.io/chart-nuclide/zindex.html
 
 ![image](https://github.com/user-attachments/assets/e24b8e8c-74cf-494b-8a15-7d9feab3f284)
+
+https://iopscience.iop.org/article/10.1088/1674-1137/abddb0
