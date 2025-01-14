@@ -57,7 +57,14 @@ click on image to view original image
 # Chemical Elements Extented Periodic჻ TAble TbIiCS ЧØŒ or 327 & Beyond uPp to 400 elements, counted Isotopes, mm Everything Sciensists Have 
 to Explore untill Year 3333, if at 2076 Comet Halley bypass Planet without Impact ... Have Already Publisched Solution, but guess no more brave "ERI3", who so sad "klättrad uPp PÅ RÖCK'S och STJÄRNAR Spellar inget roll direction uPp och nere".
 
-![image](https://github.com/user-attachments/assets/b9706208-6f36-4445-93f4-ce794faafab2)
+[![image](https://github.com/user-attachments/assets/b9706208-6f36-4445-93f4-ce794faafab2)
+](https://aibolem.github.io/00/)
+
+# Chemical Composites uPp to 7000 
+
+Soon be linked too
+
+![image](https://github.com/user-attachments/assets/71a83957-e336-440d-80cf-20c292a84eb7)
 
 
 Men'de'LÖV LEE 
