@@ -54,3 +54,10 @@ click on image to view original image
 
 [![froide_pub](https://github.com/user-attachments/assets/5ca734f6-d792-4f88-bea7-fec9f2c78023)](https://barionleg.github.io/jszip/test/smile.gif)
 
+# Chemical Elements Extented Periodic჻ TAble TbIiCS ЧØŒ or 327 & Beyond uPp to 400 elements, counted Isotopes, mm Everything Sciensists Have 
+to Explore untill Year 3333, if at 2076 Comet Halley bypass Planet without Impact ... Have Already Publisched Solution, but guess no more brave "ERI3", who so sad "klättrad uPp PÅ RÖCK'S och STJÄRNAR Spellar inget roll direction uPp och nere".
+
+![image](https://github.com/user-attachments/assets/b9706208-6f36-4445-93f4-ce794faafab2)
+
+
+Men'de'LÖV LEE 
