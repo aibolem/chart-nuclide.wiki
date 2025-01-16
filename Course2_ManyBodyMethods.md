@@ -202,19 +202,21 @@ https://barionleg.github.io/Course2ManyBodyMethods/doc/baryongenesis_3b_three_bo
 https://barionleg.github.io/Course2ManyBodyMethods/doc/Задача трёх тел — Википедия.pdf
 
 
-
+https://www.pnas.org/doi/full/10.1073/pnas.1517384113
 
 https://barionleg.github.io/Course2ManyBodyMethods/doc/Открытие управляющих уравнений из данных путем разреженной идентификации нелинейных динамических систем _ PNAS.pdf
 
+სამი სხეულის გათანაბრება
 
+¥₽авнение трёх тел
 
-https://barionleg.github.io/Course2ManyBodyMethods/doc/
+https://ru.m.wikipedia.org/wiki/Задача_трёх_тел
 
+![Three-body_Problem_Animation_with_COM](https://github.com/user-attachments/assets/d23974bc-1f3e-4f14-bb61-76843f9c1370)
 
+https://zh.wikipedia.org/wiki/三体问题
 
-https://barionleg.github.io/Course2ManyBodyMethods/doc/
-
-
+https://en.wikipedia.org/wiki/Three-body_problem
 
 https://barionleg.github.io/Course2ManyBodyMethods/doc/web/course.html
 
