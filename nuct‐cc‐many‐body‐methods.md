@@ -1,6 +1,8 @@
 [Welcome to the nuct-cc-many-body-methods wiki!
 ](https://github.com/composarc/nuct-cc-many-body-methods/wiki/home)
 
+now better look on: https://github.com/barionleg/Course2ManyBodyMethods/wiki
+
 [better gif image release 3.b](https://github.com/composarc/nuct-cc-many-body-methods/releases/download/3.b/baryongenesis_3_body_methods_3b.gif)
 
 ![see](https://github.com/composarc/nuct-cc-many-body-methods/blob/gh-pages/doc/web/images/baryongenesis_3b_three_bodys_effect.gif)
