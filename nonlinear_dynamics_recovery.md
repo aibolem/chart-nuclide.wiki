@@ -1,5 +1,8 @@
-Welcome to the nonlinear_dynamics_recovery wiki!
+[Welcome to the nonlinear_dynamics_recovery wiki!
+](https://github.com/aibolem/nonlinear_dynamics_recovery/wiki/Home)
 
+
+https://github.com/aibolem/nonlinear_dynamics_recovery/wiki
 
 https://aibolem.github.io/nonlinear_dynamics_recovery/Presentation/main.pdf
 
