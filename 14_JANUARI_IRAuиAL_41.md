@@ -2,7 +2,7 @@ https://github.com/aibolem/chart-nuclide/wiki/14_JANUARI_IRAu%D0%B8AL_41/
 
 # 14_JANUARI_IRAuиAL_41
 
-## dedicated to my daughter MARY, born at today 30 years ago, and to all my children Leo & Helen too, who is born tomorow ... 
+## dedicated to my daughter MARY, born at today 31 years ago, and to all my children Leo & Helen too, who is born tomorow ... 
 
 ISOCAUNUC = ISOTOPER_CAUCASUS_NUCLIDES
 
