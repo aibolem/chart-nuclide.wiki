@@ -1,6 +1,6 @@
 [Welcome to the chart-nuclide wiki!](https://github.com/aibolem/chart-nuclide/wiki/)
 
-## [See docs weither](https://github.com/aibolem/chart-nuclide/wiki#:~:text=more%3A-,dOCS,-%3A%20https%3A//aibolem)
+## [See BACHELEOR'S docs weither](https://github.com/aibolem/chart-nuclide/wiki#:~:text=more%3A-,dOCS,-%3A%20https%3A//aibolem)
 
 https://people.physics.anu.edu.au/~ecs103/chart3d/
 
