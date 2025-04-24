@@ -1,6 +1,6 @@
 [Welcome to the chart-nuclide wiki!](https://github.com/aibolem/chart-nuclide/wiki/)
 
-## [See МгУ BACHELEOR'S docs weither](https://github.com/aibolem/chart-nuclide/wiki#:~:text=more%3A-,dOCS,-%3A%20https%3A//aibolem)
+## [See МгУ BACHELEOR'S Thesis weither](https://github.com/aibolem/chart-nuclide/wiki#:~:text=more%3A-,dOCS,-%3A%20https%3A//aibolem)
 
 https://people.physics.anu.edu.au/~ecs103/chart3d/
 
@@ -50,6 +50,6 @@ https://aibolem.github.io/chart-nuclide/example/craters_map.svg
 
 more: 
 
-# MGU [MO©KBA.₽µ ₾OV UNIVERCITY] BACHELEOR'S dOCS: https://aibolem.github.io/chart-nuclide/kodbok/nc.html
+# MGU [MO©KBA.₽µ ₾OV UNIVERCITY] BACHELEOR'S Thesis: https://aibolem.github.io/chart-nuclide/kodbok/nc.html
 
 ![image](https://github.com/user-attachments/assets/72e58660-2f0f-4601-9fb5-88acaae3d5d2)
