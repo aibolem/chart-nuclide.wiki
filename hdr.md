@@ -6,6 +6,11 @@
 
 [![hrd](https://raw.githubusercontent.com/barionleg/Scattertext-PyData/df1fba920169a4ab56177ac80c1c79eade898fc2/hrd/HRD_for_bright_or_nearby_stars-ru.svg)]
 
+# [hRdru](https://ru.wikipedia.org/wiki/Класс_светимости) илижек гОДЕ и От каких ДВучёниих иберуться ДРАПпО ...
+
+![image](https://github.com/user-attachments/assets/246ecabc-8561-4f8e-b0c0-effa43793cb5)
+
+
 # [Similarity gensim diagram](https://barionleg.github.io/Scattertext-PyData/output/demo_similarity_gensim.html)
 
 ## ₽убЛикую свой наблюдения, катОрые пройсходят в реальном времени ... жил да был ... и хотел взглянуть на ИЗОКАУНУС как начили вылезать разные темы помогающие обядинить мой наблюдения и в этОй и в других ДЖизнях ... Да, нужен целый НИИ чтОб успевать всйо, а ДРузя ГрузЯ в ДРуЗиR ... Who want to help? it about to save humanity ... 
