@@ -1,6 +1,6 @@
 [Welcome to the chart-nuclide wiki!](https://github.com/aibolem/chart-nuclide/wiki/)
 
-## [See МгУ BACHELEOR'S Thesis weither](https://github.com/aibolem/chart-nuclide/wiki#:~:text=more%3A-,dOCS,-%3A%20https%3A//aibolem)
+## [See МгУ BACHELEOR'S Thesis weither](https://github.com/aibolem/chart-nuclide/wiki#:~:text=more%3A-,MGU%20%5BMO%C2%A9KBA.%E2%82%BD%C2%B5%20%E2%82%BEOV%20UNIVERCITY%5D%20BACHELEOR%27S%20Thesis,-%3A%20https%3A//aibolem)
 
 https://people.physics.anu.edu.au/~ecs103/chart3d/
 
