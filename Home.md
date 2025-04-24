@@ -1,5 +1,7 @@
 [Welcome to the chart-nuclide wiki!](https://github.com/aibolem/chart-nuclide/wiki/)
 
+## See docs weither:
+
 https://people.physics.anu.edu.au/~ecs103/chart3d/
 
 Annotacion decey mode:
@@ -47,3 +49,7 @@ https://aibolem.github.io/chart-nuclide/example/craters_map.svg
 ![image](https://github.com/user-attachments/assets/f189cdfe-8913-4ad8-8abf-43f1ef0dd258)
 
 more: 
+
+# dOCS: https://aibolem.github.io/chart-nuclide/kodbok/nc.html
+
+![image](https://github.com/user-attachments/assets/72e58660-2f0f-4601-9fb5-88acaae3d5d2)
