@@ -40,8 +40,8 @@ https://barionleg.github.io/Scattertext-PyData/output/Conventions2012Gender.html
 
 
 
-![image](https://github.com/user-attachments/assets/11e26ded-1426-48ba-91aa-185277c08aca)
-
+[![image](https://github.com/user-attachments/assets/11e26ded-1426-48ba-91aa-185277c08aca)
+](https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0_%D1%82%D1%80%D1%91%D1%85_%D1%82%D0%B5%D0%BB)
 
 # [nuct-cc-many-body-methods](https://github.com/composarc/nuct-cc-many-body-methods/wiki)
 
