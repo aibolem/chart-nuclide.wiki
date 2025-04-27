@@ -38,7 +38,14 @@ https://barionleg.github.io/Scattertext-PyData/output/Conventions2012Gender.html
 
 ![image](https://github.com/user-attachments/assets/aee38940-c06e-49ee-bcd9-a051e75035c7)
 
+
+
+![image](https://github.com/user-attachments/assets/11e26ded-1426-48ba-91aa-185277c08aca)
+
+
 # [nuct-cc-many-body-methods](https://github.com/composarc/nuct-cc-many-body-methods/wiki)
+
+## ე.წ. 3 სხეულის ურთიერთობა. [взаимодействие трёх тел или больше ...](https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0_%D1%82%D1%80%D1%91%D1%85_%D1%82%D0%B5%D0%BB)
 
 https://github.com/composarc/nuct-cc-many-body-methods/wiki
 
