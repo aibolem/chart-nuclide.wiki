@@ -1,5 +1,18 @@
 # [HRd](https://github.com/barionleg/Scattertext-PyData/wiki/hrd)
 
+[МОДЕЛИРОВАНИЕ СИНТЕЗА ТЯЖЕЛЫХ ЯДЕР В ЯR-ПРОЦЕССЕ](https://aibolem.github.io/chart-nuclide/kodbok/nc.html).
+
+MODELING OF THE SYNTHESIS OF HEAVY NUCLEI IN THE "R" PROCESS wich actually are ЯR!
+
+to listen by your browser extension: 
+
+# https://aibolem.github.io/chart-nuclide/kodbok/nc.html
+
+### https://aibolem.github.io/chart-nuclide/kodbok/МОДЕЛИРОВАНИЕ_СИНТЕЗА_ТЯЖЕЛЫХ_ЯДЕР_В_R_ПPOCECCE.pdf
+:
+
+https://aibolem.github.io/chart-nuclide/kodbok/МОДЕЛИРОВАНИЕ_СИНТЕЗА_ТЯЖЕЛЫХ_ЯДЕР_В_R_ПPOCECCE.pdf
+
 ## диаграмма [Герцшпрунга-Рассела](https://ru.wikipedia.org/wiki/Диаграмма_Герцшпрунга_—_Рассела)
 
 [Диагра́мма](https://de.wikipedia.org/wiki/Hertzsprung-Russell-Diagramm) Герцшпру́нга — Ра́ссела (Рессела, сокращённо диаграмма Г—Р) — диаграмма рассеяния, используемая в астрономии, которая представляет зависимость между абсолютной звёздной величиной и спектральным классом для звёзд, либо между другими величинами, которые тесно связаны с этими параметрами.
