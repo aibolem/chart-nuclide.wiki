@@ -2,6 +2,11 @@
 
 ## [See МгУ BACHELEOR'S Thesis "МОДЕЛИРОВАНИЕ_СИНТЕЗА_ТЯЖЕЛЫХ_ЯДЕР_В_ЯR_ПPOCECCE" weither im hdr](https://github.com/aibolem/chart-nuclide/wiki/hdr)
 
+https://aibolem.github.io/dbrein/FrontEnd/chartnuclidgemz.html
+
+![image](https://github.com/user-attachments/assets/98ea99e0-078d-4b85-861c-0b81303403d6)
+
+
 https://people.physics.anu.edu.au/~ecs103/chart3d/
 
 Annotacion decey mode:
