@@ -1,6 +1,7 @@
 [Welcome to the visualize-it wiki!
 ](https://github.com/barionleg/visualize-it/wiki/Home)
 
+see: ["МОДЕЛИРОВАНИЕ_СИНТЕЗА_ТЯЖЕЛЫХ_ЯДЕР_В_ЯR_ПPOCECCE" weither im hdr](https://github.com/aibolem/chart-nuclide/wiki/hdr)
 
 
 https://barionleg.github.io/visualize-it/nuclear_fusion/simulation.html
