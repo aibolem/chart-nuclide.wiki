@@ -6,14 +6,12 @@ About Isobars: Nuclear Medicine Begins with a Boa Constrictor
 https://ru.wikipedia.org/wiki/Изобары
 
 ```
-<html>
-<body>
-<!--StartFragment-->
+
 № | Массовое число | Изобарная триада
--- | -- | --
-1 | 40 | 18Ar  19K (β+, β−, ε) 20Ca
-2 | 50 | 22Ti  23V (β+, β−) 24Cr
-3 | 96 | 40Zr (2β−) 42Mo  44Ru
+--|  -- | --
+1 |  40 | 18Ar  19K (β+, β−, ε) 20Ca
+2 |  50 | 22Ti  23V (β+, β−) 24Cr
+3 |  96 | 40Zr (2β−) 42Mo  44Ru
 4 | 124 | 50Sn  52Te  54Xe (2ε)
 5 | 130 | 52Te (2β−) 54Xe  56Ba (2ε)
 6 | 136 | 54Xe (2β−) 56Ba  58Ce
@@ -21,9 +19,6 @@ https://ru.wikipedia.org/wiki/Изобары
 8 | 176 | 70Yb  71Lu (β−) 72Hf
 9 | 180 | 72Hf  73Ta (изомер) 74W (α)
 
-<!--EndFragment-->
-</body>
-</html>
 
 ```
 
