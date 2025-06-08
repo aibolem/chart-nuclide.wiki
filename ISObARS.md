@@ -5,6 +5,8 @@ About Isobars: Nuclear Medicine Begins with a Boa Constrictor
 
 https://ru.wikipedia.org/wiki/Изобары
 
+https://aibolem.github.io/chart-nuclide/kodbok/isobar_triader/table.html
+
 ```
 
 № | Массовое число | Изобарная триада
