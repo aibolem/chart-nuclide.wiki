@@ -5,10 +5,36 @@ About Isobars: Nuclear Medicine Begins with a Boa Constrictor
 
 https://ru.wikipedia.org/wiki/Изобары
 
+```
+<html>
+<body>
+<!--StartFragment-->
+№ | Массовое число | Изобарная триада
+-- | -- | --
+1 | 40 | 18Ar  19K (β+, β−, ε) 20Ca
+2 | 50 | 22Ti  23V (β+, β−) 24Cr
+3 | 96 | 40Zr (2β−) 42Mo  44Ru
+4 | 124 | 50Sn  52Te  54Xe (2ε)
+5 | 130 | 52Te (2β−) 54Xe  56Ba (2ε)
+6 | 136 | 54Xe (2β−) 56Ba  58Ce
+7 | 138 | 56Ba  57La (ε, β−) 58Ce
+8 | 176 | 70Yb  71Lu (β−) 72Hf
+9 | 180 | 72Hf  73Ta (изомер) 74W (α)
+
+<!--EndFragment-->
+</body>
+</html>
+
+```
+
+![image](https://github.com/user-attachments/assets/45c4e2ad-8500-4d85-ab56-42f42ff1a03f)
+
+
 ways to arrive at ISObARS: https://ru.wikipedia.org/wiki//Таблица_изотопов
 
 https://ru.wikipedia.org/wiki/Изотопы
 
+известно 3437 изотопов всех элементов, из них 252 изотопа [стабильны](https://ru.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%B1%D0%B8%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9_%D0%B8%D0%B7%D0%BE%D1%82%D0%BE%D0%BF)[[](https://ru.wikipedia.org/wiki/%D0%98%D0%B7%D0%BE%D1%82%D0%BE%D0%BF%D1%8B#cite_note-nubase2016-5)
 
 [THE JOURNAL OF NUCLEAR MEDICINE ](https://aibolem.github.io/chart-nuclide/kodbok/581.full.pdf)
 
