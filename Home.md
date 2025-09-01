@@ -91,4 +91,6 @@ lokalt: L:\Clones_github\chart_nuclide\161DY
 
 https://www.youtube.com/watch?v=PZS8FZyIFrA
 
+[ЯДЕРНОЕ НЕУПРУГОЕ РАССЕЯНИЕ С 161DY](https://www.esrf.fr/UsersAndScience/Publications/Highlights/2001/CAD/CAD4.html)
+
 
