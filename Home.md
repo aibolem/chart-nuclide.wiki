@@ -1,6 +1,8 @@
 [Welcome to the chart-nuclide wiki!](https://github.com/aibolem/chart-nuclide/wiki/)
 
-## [See МгУ BACHELEOR'S Thesis "МОДЕЛИРОВАНИЕ_СИНТЕЗА_ТЯЖЕЛЫХ_ЯДЕР_В_ЯR_ПPOCECCE" weither im hdr](https://github.com/aibolem/chart-nuclide/wiki/hdr)
+# 🤼‍♂️  UNiiBEPuw? ЮнииВЕРиш? ვიპŒვNNH²ø-I
+
+## [See МгУ = MgU BACHELEOR'S Thesis "МОДЕЛИРОВАНИЕ_СИНТЕЗА_ТЯЖЕЛЫХ_ЯДЕР_В_ЯR_ПPOCECCE" weither im hdr](https://github.com/aibolem/chart-nuclide/wiki/hdr)
 
 https://aibolem.github.io/dbrein/FrontEnd/chartnuclidgemz.html
 
