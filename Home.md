@@ -60,3 +60,35 @@ more:
 # MGU [MO©KBA.₽µ ₾OV UNIVERCITY] BACHELEOR'S Thesis: https://aibolem.github.io/chart-nuclide/kodbok/nc.html
 
 ![image](https://github.com/user-attachments/assets/72e58660-2f0f-4601-9fb5-88acaae3d5d2)
+
+[VÅRdCENTRAL](https://sv.wikipedia.org/wiki/Vårdcentral)
+
+<img width="250" height="47" alt="image" src="https://github.com/user-attachments/assets/50c49450-3e44-4858-9c57-c8e1d76638e9" />
+
+<img width="250" height="160" alt="image" src="https://github.com/user-attachments/assets/bc474fa9-e262-4b31-8297-f9a3052109eb" />
+
+St. Lars vårdcentral i Lund.
+
+<img width="250" height="144" alt="image" src="https://github.com/user-attachments/assets/05de71ca-a107-443e-bb4d-226f5a5c8cc4" />
+
+Stockholms läns landstings vårdcentral i Gustavsberg i Värmdö kommun
+
+___
+___
+
+# [161 DY](https://www.nndc.bnl.gov/nudat3/getdataset.jsp?nucleus=161Dy)
+
+## [Диспрозий](https://ru.wikipedia.org/wiki/Диспрозий)
+
+lokalt: L:\Clones_github\chart_nuclide\161DY
+
+[Terfenol-D](https://en.wikipedia.org/wiki/Terfenol-D)
+
+При увеличении соотношения Tb и Dy магнитострикционные свойства полученного сплава будут действовать при температурах до -200 °C, а при уменьшении они могут работать максимум при 200 °C.
+
+[<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/e89f2f82-b77d-4ac7-85c1-afd1614316f0" />
+](https://en.wikipedia.org/wiki/Terfenol-D)
+
+https://www.youtube.com/watch?v=PZS8FZyIFrA
+
+
