@@ -27,6 +27,9 @@ https://aibolem.github.io/dbrein/FrontEnd/dbrhoinucligem.html
 
 https://people.physics.anu.edu.au/~ecs103/chart3d/
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/9b1b71d0-8ff6-49c3-aa98-62281a04f371" />
+
+
 Annotacion decey mode:
 
 ![image](https://github.com/user-attachments/assets/7e81bfe6-1d9e-4f4c-a79f-a9a1f0ed2c94)
