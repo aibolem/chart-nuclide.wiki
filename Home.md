@@ -4,6 +4,8 @@
 
 https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides.html
 
+https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides-2.html
+
 13% is best size to view whole image on display
 
 <img width="1350" height="751" alt="image" src="https://github.com/user-attachments/assets/3c126c84-dcc4-4405-8afc-7a73566a9a8b" />
