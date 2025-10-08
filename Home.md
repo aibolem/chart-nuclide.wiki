@@ -4,7 +4,9 @@
 
 ## [See МгУ = MgU BACHELEOR'S Thesis "МОДЕЛИРОВАНИЕ_СИНТЕЗА_ТЯЖЕЛЫХ_ЯДЕР_В_ЯR_ПPOCECCE" weither im hdr](https://github.com/aibolem/chart-nuclide/wiki/hdr)
 
-# <[МОДЕЛИРОВАНИЕ СИНТЕЗА ТЯЖЕЛЫХ ЯДЕР В ЯR-ПРОЦЕССЕ](https://aibolem.github.io/chart-nuclide/kodbok/nc.html)>
+https://aibolem.github.io/chart-nuclide/kodbok/nc.html
+
+### <[МОДЕЛИРОВАНИЕ СИНТЕЗА ТЯЖЕЛЫХ ЯДЕР В ЯR-ПРОЦЕССЕ](https://aibolem.github.io/chart-nuclide/kodbok/nc.html)>
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/7c5bc668-c483-47ea-a82e-99195b7d1f2e" />
 
