@@ -2,6 +2,11 @@
 
 # 🤼‍♂️  UNiiBEPuw? ЮнииВЕРиш? ვიპŒვNNH²ø-I
 
+https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides.html
+
+<img width="1348" height="750" alt="image" src="https://github.com/user-attachments/assets/06011ac8-3853-4c30-b0e3-58cb9b9d8e01" />
+
+
 ## [See МгУ = MgU BACHELEOR'S Thesis "МОДЕЛИРОВАНИЕ_СИНТЕЗА_ТЯЖЕЛЫХ_ЯДЕР_В_ЯR_ПPOCECCE" weither im hdr](https://github.com/aibolem/chart-nuclide/wiki/hdr)
 
 https://aibolem.github.io/chart-nuclide/kodbok/nc.html
@@ -113,5 +118,11 @@ lokalt: L:\Clones_github\chart_nuclide\161DY
 https://www.youtube.com/watch?v=PZS8FZyIFrA
 
 [ЯДЕРНОЕ НЕУПРУГОЕ РАССЕЯНИЕ С 161DY](https://www.esrf.fr/UsersAndScience/Publications/Highlights/2001/CAD/CAD4.html)
+
+
+https://aibolem.github.io/chart-nuclide/example/cratersmerc.html
+
+<img width="1347" height="750" alt="image" src="https://github.com/user-attachments/assets/411261ff-dc89-4776-8486-ce1998277d22" />
+
 
 
