@@ -4,7 +4,13 @@
 
 https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides.html
 
+13% is best size to view whole image on display
+
 <img width="1350" height="751" alt="image" src="https://github.com/user-attachments/assets/3c126c84-dcc4-4405-8afc-7a73566a9a8b" />
+
+200% max zoom
+
+<img width="1346" height="752" alt="image" src="https://github.com/user-attachments/assets/95c030f0-9c51-43d1-a980-36761a5ff6fb" />
 
 
 ## [See МгУ = MgU BACHELEOR'S Thesis "МОДЕЛИРОВАНИЕ_СИНТЕЗА_ТЯЖЕЛЫХ_ЯДЕР_В_ЯR_ПPOCECCE" weither im hdr](https://github.com/aibolem/chart-nuclide/wiki/hdr)
