@@ -4,7 +4,7 @@
 
 https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides.html
 
-<img width="1348" height="750" alt="image" src="https://github.com/user-attachments/assets/06011ac8-3853-4c30-b0e3-58cb9b9d8e01" />
+<img width="1350" height="751" alt="image" src="https://github.com/user-attachments/assets/3c126c84-dcc4-4405-8afc-7a73566a9a8b" />
 
 
 ## [See МгУ = MgU BACHELEOR'S Thesis "МОДЕЛИРОВАНИЕ_СИНТЕЗА_ТЯЖЕЛЫХ_ЯДЕР_В_ЯR_ПPOCECCE" weither im hdr](https://github.com/aibolem/chart-nuclide/wiki/hdr)
