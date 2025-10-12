@@ -2,9 +2,14 @@
 
 # 🤼‍♂️  UNiiBEPuw? ЮнииВЕРиш? ვიპŒვNNH²ø-I
 
-https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides.html
+
 
 https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides-2.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d256500b-9ea9-4e6f-b86f-21b6d1cc692b" /><img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/71ffee94-c9f6-4c55-97a7-7550ef7250b5" />
+
+https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides.html
+
 
 13% is best size to view whole image on display
 
