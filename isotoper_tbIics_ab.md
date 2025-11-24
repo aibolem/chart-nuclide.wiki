@@ -9,6 +9,11 @@ https://aibolem.github.io/00/isotoper_ur/isotoper_tbIics_ab.html
 <img width="1314" height="519" alt="image" src="https://github.com/user-attachments/assets/b40c4cb6-39b0-48c5-9ba5-fe5375b6472e" />
 
 
+https://aibolem.github.io/00/a_spect/ru/md3/isotoppgeot.html
+
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/75dabaf6-863f-4e42-882e-9eb417ccd748" />
+
+
 
 <html>
 <body>
