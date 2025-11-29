@@ -1,5 +1,7 @@
 [Welcome to the chart-nuclide wiki!](https://github.com/aibolem/chart-nuclide/wiki/)
 
+lokalt files: L:\Clones_github\kml-gh-pages\final_index_isocaunuc
+
 # 🤼‍♂️  UNiiBEPuw? ЮнииВЕРиш? ვიპŒვNNH²ø-I
 
 Nuclides_Isotopes_OBeR_CAUCASIAN_D'BÆ℞ㅎᵉჼ
