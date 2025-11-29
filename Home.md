@@ -4,6 +4,7 @@
 
 Nuclides_Isotopes_OBeR_CAUCASIAN_D'BÆ℞ㅎᵉჼ
 
+https://bankn8iicsap.fandom.com/sv/wiki/Main_Page
 
 https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides-2.html
 
