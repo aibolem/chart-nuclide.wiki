@@ -1,5 +1,7 @@
 [Welcome to the chart-nuclide wiki!](https://github.com/aibolem/chart-nuclide/wiki/)
 
+all ㅎabout ©hÅRT Иµcli$e©  (chart nuclides & Isotope TbIicsA.P.:჻) 🚂RLocalT: L:/Clones_github/chart_nuclide/8_TbIiCSAPi/bc_table 
+
 lokalt files: L:\Clones_github\kml-gh-pages\final_index_isocaunuc
 
 # 🤼‍♂️  UNiiBEPuw? ЮнииВЕРиш? ვიპŒვNNH²ø-I
