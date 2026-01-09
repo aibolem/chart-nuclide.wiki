@@ -2,7 +2,7 @@
 
 # how to write uPper case Pi:
 
-#### from neutron database (datanota) 💻b 
+#### from [neutron database](https://people.physics.anu.edu.au/~ecs103/chart3d/) (datanota) 💻b 
 
 <br>J<sup>π</sup> = 1/2<sup>+</sup>&nbsp;&nbsp;<a href="https://doi.org/10.1088/1674-1137/abddae">[🔗 link 🔗]</a>
 
