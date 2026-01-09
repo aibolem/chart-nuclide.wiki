@@ -1,5 +1,19 @@
 [Welcome to the chart-nuclide wiki!](https://github.com/aibolem/chart-nuclide/wiki/)
 
+# how to write uPper case Pi:
+
+#### from neutron database (datanota) 💻b 
+
+<br>J<sup>π</sup> = 1/2<sup>+</sup>&nbsp;&nbsp;<a href="https://doi.org/10.1088/1674-1137/abddae">[🔗 link 🔗]</a>
+
+___
+
+```
+<br>J<sup>π</sup> = 1/2<sup>+</sup>&nbsp;&nbsp;<a href="https://doi.org/10.1088/1674-1137/abddae">[🔗 link 🔗]</a>
+
+```
+___
+
 all ㅎabout ©hÅRT Иµcli$e©  (chart nuclides & Isotope TbIicsA.P.:჻) 🚂RLocalT: L:/Clones_github/chart_nuclide/8_TbIiCSAPi/bc_table 
 
 lokalt files: L:\Clones_github\kml-gh-pages\final_index_isocaunuc
