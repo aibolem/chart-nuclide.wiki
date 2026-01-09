@@ -116,6 +116,10 @@ https://aibolem.github.io/chart-nuclide/example/craters_map.svg
 
 more: 
 
+#### bit about MOCKBA or (in peuples MoscoW; how yu know or maybe nicht, AckÅdemics ⛩ schreib isst UniværcelliC & <reværcellic> და მაშსადამე ისეა როგორც დამაარსებლები წერაობდნენ და გენეტიკურ ვინფორმაციას იხსენებდნენ. <br>J<sup>თუ რაფრა, შეიტყობთ იქინე, ანუ 🚳 i©iჼᵉ</sup>. 1932_ში როქირებული ანუ roockered MocikbA (it's about "🎶'"'"' "musical" or known & jet unknown c. arrived classic music & all the rest music, known at time, inklusive used MocikÅლიschez NÅтØ©i°ჼ'"'"' (nota'at'ionic  stage) or NOKey'c'i°°ჼჼ).
+
+###### mjau phayou ... (it are variety of 'Know hoW' in specific sciense, wich need to know not even 4 scientific enad languages like Ångströmms Svenska, Physic Chemie d'wÅrginal Pycckuü, TRANSLIT or minst Frenglisch (från frangljus), Svenglisch (Svengljus) etc, und genau Deutsch (one of my genetic direction grandgrandma Deuteris ტÅი.; Deitlands; mm ), [ノウノウハウ](https://en.wikipedia.org/wiki/Nou_Nou_Hau) "nou nou hau"). So, why I start to explain SibÆRiA ჭაღარა СибиРЬ, ღРубЛиЯP? and our movements like "воЛЬшое ПпППереселение" ... и не гОже вам не веть знать другОе вашых воЛЬших предков энад ЯзыкАРп, коль на тО ПРошЛо ... 
+
 # MGU [MO©KBA.₽µ ₾OV UNIVERCITY] BACHELEOR'S Thesis: https://aibolem.github.io/chart-nuclide/kodbok/nc.html
 
 ![image](https://github.com/user-attachments/assets/72e58660-2f0f-4601-9fb5-88acaae3d5d2)
