@@ -30,6 +30,10 @@ https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides-2.html
 
 https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides.html
 
+Click on image to [see map](https://www.google.com/maps/place/Caucasus+Mountains/@42.4752229,43.2302826,1007356m/data=!3m1!1e3!4m6!3m5!1s0x4045154111440455:0x33ed9a8810ece47e!8m2!3d42.6366153!4d44.157621!16zL20vMDFoanFr?authuser=0&entry=ttu&g_ep=EgoyMDI2MDMxOC4xIKXMDSoASAFQAw%3D%3D), but even more on my [(frau mutter) mothers github](https://github.com/composarc/WebWorldWind/wiki)
+
+[<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4a30f3cf-74fe-4247-b196-483b26391cac" />
+](https://www.google.com/maps/place/Caucasus+Mountains/@42.4752229,43.2302826,503678m/data=!3m1!1e3!4m6!3m5!1s0x4045154111440455:0x33ed9a8810ece47e!8m2!3d42.6366153!4d44.157621!16zL20vMDFoanFr?authuser=0&entry=ttu&g_ep=EgoyMDI2MDMxOC4xIKXMDSoASAFQAw%3D%3D)
 
 13% is best size to view whole image on display
 
