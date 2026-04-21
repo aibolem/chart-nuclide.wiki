@@ -28,6 +28,17 @@ https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides-2.html
 
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d256500b-9ea9-4e6f-b86f-21b6d1cc692b" /><img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/71ffee94-c9f6-4c55-97a7-7550ef7250b5" />
 
+"uppside down" version:   https://aibolem.github.io/chart-nuclide/index-orig.html
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/dee9dab0-f7a8-43b7-ba42-ab3747855b9f" />
+
+
+
+My version associates with [d3eAtom](https://github.com/barionleg/d3eatom) & WebWorldWind & [KML](https://github.com/aibolem/kml/wiki/isocaunuc) & one more : https://github.com/barionleg/Georgien.fr/wiki/WebWorldWind
+
+https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides-2.html
+
+
 https://aibolem.github.io/chart-nuclide/example/isotopeschartnuclides.html
 
 Click on image to [see map](https://www.google.com/maps/place/Caucasus+Mountains/@42.4752229,43.2302826,1007356m/data=!3m1!1e3!4m6!3m5!1s0x4045154111440455:0x33ed9a8810ece47e!8m2!3d42.6366153!4d44.157621!16zL20vMDFoanFr?authuser=0&entry=ttu&g_ep=EgoyMDI2MDMxOC4xIKXMDSoASAFQAw%3D%3D), but even more on my [(frau mutter) mothers github](https://github.com/composarc/WebWorldWind/wiki)
