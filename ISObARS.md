@@ -1,5 +1,13 @@
 # [ISObARS](https://github.com/aibolem/chart-nuclide/wiki/ISObARS)
 
+[isobars](https://ru.ruwiki.ru/wiki/Изобары)
+
+Les isobares (singulier : isobare ; grec ancien : ἴσος [isos] « même » + βάρος [baros] « poids ») sont des nucléides d’éléments différents ayant le même nombre de masse ; par exemple, ⁴⁰Ar, ⁴⁰K et ⁴⁰Ca sont des isobares. Ce terme a été proposé en 1918 par le chimiste britannique Alfred Walter Stewart[1].
+
+Изоба́ры (в ед.ч. изоба́р; др.-греч. ἴσος [isos] «одинаковый» + βάρος [baros] «вес») — нуклиды разных элементов, имеющие одинаковое массовое число; например, изобарами являются 40Ar, 40K, 40Ca. Термин предложен в 1918 году британским химиком Альфредом Уолтером Стюартом[1].
+
+Isobars (singular: isobar; Ancient Greek: ἴσος [isos] "same" + βάρος [baros] "weight") are nuclides of different elements that have the same mass number; for example, 40Ar, 40K, 40Ca are isobars. The term was proposed in 1918 by the British chemist Alfred Walter Stewart[1].
+
 About Isobars: Nuclear Medicine Begins with a Boa Constrictor
 
 
