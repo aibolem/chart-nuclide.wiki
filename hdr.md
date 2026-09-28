@@ -1,4 +1,4 @@
-# [HRd](https://github.com/barionleg/Scattertext-PyData/wiki/hrd)
+# [HRd](https://github.com/aibolem/chart-nuclide/tree/main/kodbok)
 
 [МОДЕЛИРОВАНИЕ СИНТЕЗА ТЯЖЕЛЫХ ЯДЕР В ЯR-ПРОЦЕССЕ](https://aibolem.github.io/chart-nuclide/kodbok/nc.html).
 
